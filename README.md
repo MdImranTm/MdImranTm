@@ -1,393 +1,519 @@
+
 <div align="center">
 
-# 👋 Hi, I'm Md Imran
+# Hey, I'm Md Imran 👋
 
-### AI-Powered Web & App Developer • SaaS Builder • Vibe Coding Specialist • Automation Enthusiast
+### Developer • Builder • AI & Automation Enthusiast
 
-Building modern websites, mobile apps, SaaS products, AI-powered tools and automation systems.
+I like building useful things for the web and mobile — especially tools that save time, simplify repetitive work, or turn an idea into something people can actually use.
 
 📍 Bangladesh 🇧🇩
+
+<br>
+
+<a href="https://github.com/MdImranTm">
+  <img src="https://img.shields.io/badge/GitHub-MdImranTm-181717?style=for-the-badge&logo=github" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=MdImranTm&style=for-the-badge&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👋 About Me
 
-I'm **Md Imran**, a developer and builder from Bangladesh focused on creating practical digital products with modern technologies and AI-assisted development workflows.
+I'm **Md Imran**, a student and developer from Bangladesh.
 
-I enjoy turning ideas into real products — from responsive websites and mobile applications to SaaS platforms, AI-powered tools, automation systems and backend infrastructure.
+My academic background is in **Chemistry**, but outside the classroom I spend a lot of my time learning software development and working on my own projects.
 
-My development approach combines **traditional programming, modern frameworks, APIs, databases and AI-assisted / vibe coding workflows** to build products faster while keeping them practical, scalable and user-friendly.
+Most of the things I build start with a simple question:
 
-I'm currently studying **Chemistry (Honours)** while continuously expanding my skills in software development, artificial intelligence and product building.
+**“Can I make this easier, faster, or more useful?”**
 
----
+That has led me to experiment with websites, mobile apps, admin dashboards, SaaS ideas, automation systems, APIs, AI tools, content platforms and a number of small utilities.
 
-## 💡 What I Build
+I'm especially interested in projects where the frontend, backend and automation all work together as one complete product.
 
-🌐 Modern Websites & Web Applications
-📱 Cross-Platform Mobile Applications
-🤖 AI-Powered Tools & Applications
-⚡ SaaS Products
-🔄 Workflow Automation Systems
-🧠 AI API Integrations
-🗄️ Backend & Database Systems
-🔐 Authentication & User Management
-💳 Subscription & Payment Systems
-📊 Admin Dashboards
-🎨 Responsive UI/UX
-📡 API-Based Platforms
-☁️ Cloud-Connected Applications
-📲 Progressive Web Apps
-🛠️ Internal Business Tools
-📈 Content & Publishing Automation
+I'm still learning every day, and most of what I know has come from building things, breaking them, fixing them, and doing it again.
 
 ---
 
-## 🧠 AI & Automation
+## 🧩 What I Usually Work On
 
-I enjoy experimenting with AI as both a development tool and a core component of products.
-
-My interests include:
-
-* AI-assisted software development
-* Vibe coding workflows
-* AI-powered SaaS applications
-* LLM integrations
-* OpenAI-compatible APIs
-* AI content generation systems
-* Automated publishing workflows
-* AI image generation integrations
-* Intelligent productivity tools
-* Prompt engineering
-* Multi-model AI workflows
-* AI-powered admin systems
-* API orchestration
-* Automated content pipelines
-
-I believe AI works best when it helps people **build, learn, automate and solve real problems**.
+- 🌐 Websites and web applications
+- 📱 Flutter mobile applications
+- 🤖 AI-assisted tools
+- ⚡ SaaS products
+- 🔄 Workflow automation
+- 🧠 AI and LLM API integrations
+- 🗄️ Databases and backend systems
+- 🔐 Authentication and user accounts
+- 📊 Admin dashboards
+- 💳 Subscription and payment flows
+- 📡 Streaming interfaces
+- 📑 Content management systems
+- ☁️ Cloud-connected applications
+- 📲 Responsive and mobile-first interfaces
+- 🛠️ Small utility tools
+- 📈 Publishing and content workflows
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-### 💻 Languages
+These are the technologies I currently use, experiment with, or am actively learning.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge\&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-000?style=for-the-badge\&logo=typescript)
-![HTML5](https://img.shields.io/badge/HTML5-000?style=for-the-badge\&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge\&logo=css3)
-![PHP](https://img.shields.io/badge/PHP-000?style=for-the-badge\&logo=php)
-![Dart](https://img.shields.io/badge/Dart-000?style=for-the-badge\&logo=dart)
+## Languages
 
-### ⚛️ Frontend & Web
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript)
+![HTML5](https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3)
+![PHP](https://img.shields.io/badge/PHP-000?style=for-the-badge&logo=php)
+![Dart](https://img.shields.io/badge/Dart-000?style=for-the-badge&logo=dart)
 
-![React](https://img.shields.io/badge/React-000?style=for-the-badge\&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge\&logo=nextdotjs)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000?style=for-the-badge\&logo=tailwindcss)
-![JavaScript](https://img.shields.io/badge/Vanilla_JS-000?style=for-the-badge\&logo=javascript)
+---
 
-### 📱 Mobile Development
+## Frontend
 
-![Flutter](https://img.shields.io/badge/Flutter-000?style=for-the-badge\&logo=flutter)
-![Dart](https://img.shields.io/badge/Dart-000?style=for-the-badge\&logo=dart)
+![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000?style=for-the-badge&logo=tailwindcss)
+![JavaScript](https://img.shields.io/badge/Vanilla_JavaScript-000?style=for-the-badge&logo=javascript)
 
-### 🗄️ Backend & Database
+---
 
-![Supabase](https://img.shields.io/badge/Supabase-000?style=for-the-badge\&logo=supabase)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge\&logo=postgresql)
-![Firebase](https://img.shields.io/badge/Firebase-000?style=for-the-badge\&logo=firebase)
-![PHP](https://img.shields.io/badge/PHP-000?style=for-the-badge\&logo=php)
+## Mobile Development
 
-### ☁️ Deployment & Infrastructure
+![Flutter](https://img.shields.io/badge/Flutter-000?style=for-the-badge&logo=flutter)
+![Dart](https://img.shields.io/badge/Dart-000?style=for-the-badge&logo=dart)
 
-![Vercel](https://img.shields.io/badge/Vercel-000?style=for-the-badge\&logo=vercel)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-000?style=for-the-badge\&logo=cloudflare)
-![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge\&logo=github)
-![Apache](https://img.shields.io/badge/Apache-000?style=for-the-badge\&logo=apache)
-![Nginx](https://img.shields.io/badge/Nginx-000?style=for-the-badge\&logo=nginx)
+---
 
-### 🤖 AI & APIs
+## Backend & Database
 
-![OpenAI](https://img.shields.io/badge/OpenAI-000?style=for-the-badge\&logo=openai)
+![Supabase](https://img.shields.io/badge/Supabase-000?style=for-the-badge&logo=supabase)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql)
+![Firebase](https://img.shields.io/badge/Firebase-000?style=for-the-badge&logo=firebase)
+![PHP](https://img.shields.io/badge/PHP-000?style=for-the-badge&logo=php)
+
+---
+
+## Deployment & Infrastructure
+
+![Vercel](https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-000?style=for-the-badge&logo=cloudflare)
+![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github)
+![Apache](https://img.shields.io/badge/Apache-000?style=for-the-badge&logo=apache)
+![Nginx](https://img.shields.io/badge/Nginx-000?style=for-the-badge&logo=nginx)
+
+---
+
+## AI, APIs & Data
+
+![OpenAI](https://img.shields.io/badge/OpenAI-000?style=for-the-badge&logo=openai)
 ![REST API](https://img.shields.io/badge/REST_API-000?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-000?style=for-the-badge\&logo=json)
+![JSON](https://img.shields.io/badge/JSON-000?style=for-the-badge&logo=json)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql)
 
 ---
 
-# 🚀 Featured Projects & Product Work
+# 🚀 Projects & Things I've Been Building
+
+I like working on complete product ideas rather than only isolated components. Some are long-term projects, while others are experiments that help me learn a particular technology or workflow.
+
+---
 
 ## 🕌 StayGuided Me
 
-A modern Islamic audio and learning platform designed around stories, Qur'an experiences and interactive learning.
+An Islamic audio and learning application I've been working on as a larger mobile product.
 
-### Core Ideas
+The idea is to combine Islamic stories, Qur'an content and a smooth audio experience in one place.
 
-* Flutter-based mobile application
-* Supabase backend
-* User authentication
-* Audio journeys
-* Qur'an experiences
-* Islamic stories
-* Progress tracking
-* Quizzes
-* Bookmarks
-* Listening history
-* Offline downloads
-* Premium subscriptions
-* Referrals
-* Notifications
-* Deep linking
-* Admin-controlled content
-* Cross-platform architecture
+### Things I'm working into it
 
-### Technologies
+- Flutter mobile application
+- Supabase backend
+- Google authentication
+- Guest access
+- Audio player
+- Mini player and full-screen player
+- Episode-based content
+- Qur'an section
+- Arabic text and translations
+- Bookmarks
+- Listening history
+- Downloads
+- Premium access
+- Subscription options
+- Referral features
+- Notifications
+- Admin-controlled content
+- Content ordering
+- Payment workflows
+- User library
 
-`Flutter` • `Dart` • `Supabase` • `PostgreSQL` • `Firebase FCM` • `RevenueCat`
+### Stack
+
+`Flutter` • `Dart` • `Supabase` • `PostgreSQL` • `Firebase`
+
+The project has also been a good way for me to learn how much work goes into the small details of a real mobile app — player state, user permissions, database rules, mobile layouts, content management and edge cases.
 
 ---
 
 ## 🤖 Omnixa Studio
 
-A self-hosted AI-powered production and automation workspace built to simplify content creation and publishing workflows.
+Omnixa Studio is one of my experiments around AI-assisted content production and automation.
 
-### Features & Concepts
+Instead of jumping between several separate tools, the idea is to bring generation, management and publishing workflows into one place.
 
-* AI generation workflows
-* OpenAI-compatible API integrations
-* Multi-model generation
-* Automated content creation
-* Image generation
-* Pinterest publishing automation
-* Pinterest SEO workflows
-* Scheduled publishing
-* Supabase integration
-* Secure API key handling
-* Responsive dashboard
-* PWA capabilities
-* Cron-based automation
-* Production deployment support
+### Areas I've explored with it
+
+- AI text generation
+- Different AI model integrations
+- API configuration
+- Image generation workflows
+- Prompt-based workflows
+- Content preparation
+- Pinterest-related automation
+- Publishing workflows
+- Scheduling
+- Supabase integration
+- User settings
+- API key management
+- Responsive dashboard
+- Local/self-hosted use
+- PWA concepts
+- Automated background tasks
 
 ### Technologies
 
-`PHP 8.2+` • `JavaScript` • `Canvas` • `Supabase` • `PostgreSQL` • `Pinterest API` • `REST APIs`
+`PHP` • `JavaScript` • `Supabase` • `PostgreSQL` • `REST APIs`
 
----
-
-## 📡 LiveLoop Studio
-
-A project focused on live-stream workflow and media automation.
-
-### Product Direction
-
-* Live streaming workflows
-* Stream management
-* Media automation
-* Multi-platform concepts
-* Modern dashboard interface
-* Creator-oriented workflow design
-
----
-
-## 📺 LiveTVHub
-
-A browser-based streaming interface designed around a modern video viewing experience.
-
-### Features
-
-* Live channel browsing
-* Search and filtering
-* HLS playback
-* Theater mode
-* Fullscreen playback
-* Picture-in-Picture
-* Captions
-* Multiple playback sources
-* Volume controls
-* Live-edge controls
-* Responsive web interface
+A lot of this project has been about learning how separate APIs and services can be made to behave like one product.
 
 ---
 
 ## 🍳 Omnixa Kitchen
 
-A recipe and content platform built around modern publishing, SEO and automation.
+A recipe website and publishing system built around food content, structured recipe pages and easier content management.
 
-### Platform Concepts
+I wanted the admin side to be almost as important as the public website.
 
-* Recipe management
-* Admin dashboard
-* JSON recipe importing
-* Structured recipe pages
-* SEO-friendly content
-* Pinterest integration
-* Automated publishing
-* Subscriber management
-* Email workflows
-* Responsive design
-* Recipe search
-* Categories
-* Nutrition information
-* FAQs
-* Comments
-* Related recipes
-* Print-friendly recipes
+### Features I've worked on
+
+- Recipe management
+- JSON recipe import
+- Admin dashboard
+- Announcement controls
+- Recipe categories
+- Featured recipes
+- Trending sections
+- Recipe search
+- Ingredients
+- Serving calculator
+- Step-by-step methods
+- Nutrition information
+- FAQs
+- Comments and replies
+- Related recipes
+- Recipe printing
+- Pinterest integration
+- Email subscription
+- SMTP workflows
+- Advertisement placement
+- Responsive mobile layouts
+- SEO-friendly page structure
+- Social sharing
+
+One of the things this project taught me is that building the public page is often the easy part. A useful admin system needs just as much planning.
 
 ---
 
-## 📚 Anime & Entertainment Platforms
+## 📺 LiveTVHub
 
-I have also explored building content-management systems and interfaces for entertainment platforms.
+A browser-based live streaming interface.
 
-Areas include:
+The project started as an experiment in creating a cleaner streaming experience in the browser.
 
-* Episode management
-* Search and filtering
-* Multi-language organization
-* Quality selection
-* Admin dashboards
-* Content scheduling
-* Responsive interfaces
-* Download/link management
-* Structured metadata
-* Recommendation sections
+### Features
+
+- Channel browsing
+- Search
+- Categories
+- HLS playback
+- Multiple playback sources
+- Fullscreen mode
+- Theater mode
+- Picture-in-Picture
+- Captions
+- Volume controls
+- Responsive interface
+- Live playback controls
+
+---
+
+## 📡 LiveLoop Studio
+
+A project around stream management and media workflows.
+
+Some of the ideas I've explored include:
+
+- Live stream management
+- Multiple destinations
+- Media uploads
+- Stream scheduling
+- Creator dashboards
+- Automated workflows
+- Backend configuration
+- Mobile-friendly controls
+
+It is still an area I'm exploring as I learn more about media processing and streaming infrastructure.
+
+---
+
+## 🎬 Anime & Entertainment Platforms
+
+I've also spent time building and planning content-management systems for anime and entertainment websites.
+
+These projects helped me work with larger collections of structured content.
+
+### Areas I've worked on
+
+- Series management
+- Movie management
+- Episode management
+- Draft episodes
+- Episode ordering
+- Multi-language content
+- Audio language information
+- Video quality options
+- Search and filtering
+- Genres
+- Recommendations
+- Release sections
+- Admin dashboards
+- Advertisement positions
+- Link management
+- Content scheduling
+- Responsive layouts
+- Related content
+- Metadata management
+
+These projects have been useful for learning how complicated even a seemingly simple content website can become once hundreds of entries need to be managed properly.
 
 ---
 
 ## 📄 Document & Utility Tools
 
-I enjoy experimenting with utility-based SaaS products such as:
+I also enjoy smaller utility projects because they force me to focus on one clear problem.
 
-* PDF processing
-* PDF compression
-* Document translation concepts
-* Media utilities
-* Content automation
-* API-powered tools
-* Browser-based productivity utilities
+Some areas I've experimented with include:
 
----
-
-# 🔧 Development Philosophy
-
-I like building products around five principles:
-
-### 01. Keep It Simple
-
-A powerful product should still be easy for people to understand and use.
-
-### 02. Automate Repetitive Work
-
-If a process can be safely automated, I want the software to handle it.
-
-### 03. Build for Real Users
-
-Features should solve actual problems instead of existing only to look impressive.
-
-### 04. Mobile Matters
-
-Interfaces should work properly across desktop, tablet and mobile devices.
-
-### 05. Keep Learning
-
-Technology changes quickly. I continuously experiment with new tools, frameworks, APIs and AI workflows.
+- PDF tools
+- Document translation
+- PDF processing
+- Media utilities
+- Video-related tools
+- URL utilities
+- Content-processing tools
+- API-based utilities
+- Browser tools
+- Simple SaaS concepts
 
 ---
 
-# 🧩 Areas I'm Exploring
+# 🤖 AI & Automation
 
-🤖 Artificial Intelligence
-🧠 Large Language Models
-⚡ AI Agents
-🔗 API Integrations
-📱 Flutter Development
-🌐 Full-Stack Web Development
-☁️ Cloud Applications
-🗄️ Supabase & PostgreSQL
-💼 SaaS Development
-🔄 Automation
-🎨 Product Design
-📊 Admin Systems
-📡 Streaming Technology
-🔐 Authentication & Security
-📈 SEO Automation
-🛠️ Developer Tools
-🚀 Startup Product Development
+I use AI heavily in my learning and development workflow, but I try to treat it as a tool rather than a replacement for understanding the project.
+
+I normally use it for things like:
+
+- Exploring implementation ideas
+- Debugging
+- Understanding unfamiliar code
+- Planning application architecture
+- Generating starting points
+- Comparing different approaches
+- Working with APIs
+- Improving repetitive workflows
+- Writing and testing prompts
+- Building automation ideas
+- Learning new technologies
+
+I'm particularly interested in the point where **AI meets normal software development**.
+
+That includes:
+
+- LLM APIs
+- AI agents
+- Multi-model workflows
+- AI-assisted SaaS
+- Prompt engineering
+- Automated content systems
+- API orchestration
+- AI-powered dashboards
+- Workflow automation
+- Developer productivity tools
+
+I don't think every product needs AI. If a normal function solves the problem better, I'd rather use the normal function.
+
+---
+
+# 🧠 How I Like to Build
+
+My process isn't complicated.
+
+### 1. Understand the problem
+
+Before thinking about frameworks or APIs, I try to understand what the user actually needs.
+
+### 2. Build the smallest useful version
+
+I would rather have something working than spend too long designing a perfect system that never gets finished.
+
+### 3. Use it myself
+
+A lot of usability problems only become obvious after actually using the product.
+
+### 4. Fix the annoying parts
+
+If something takes too many clicks, is confusing on mobile, or keeps causing the same problem, it probably needs to be redesigned.
+
+### 5. Keep improving
+
+Most of my projects change a lot after the first version.
+
+That's part of the process.
+
+---
+
+# 🔬 Developer + Chemistry Student
+
+I'm currently studying **Chemistry (Honours)**.
+
+Software development isn't my formal university major. It's something I've chosen to learn and pursue alongside my studies.
+
+At first these might look like two very different areas, but I actually like the combination.
+
+Chemistry involves:
+
+- observation
+- problem solving
+- experimentation
+- patterns
+- careful reasoning
+
+Programming involves many of the same habits.
+
+One gives me a scientific academic background, while the other gives me a way to build things.
+
+---
+
+# 🔎 Areas I'm Exploring
+
+Right now I'm especially interested in:
+
+- Artificial Intelligence
+- Large Language Models
+- AI agents
+- Web application development
+- Flutter
+- Full-stack development
+- SaaS products
+- Supabase
+- PostgreSQL
+- Authentication
+- APIs
+- Automation
+- Cloud deployment
+- Application security
+- Admin dashboards
+- Streaming technology
+- Content systems
+- SEO automation
+- Developer tools
+- Product design
 
 ---
 
 # 🎯 Current Focus
 
-I'm currently focused on improving my ability to build complete products from idea to deployment.
+At the moment I'm trying to become better at building a product from beginning to end instead of only learning individual technologies.
 
-That includes:
+That means improving at:
 
-→ Product planning
-→ UI/UX structure
-→ Frontend development
-→ Backend architecture
-→ Database design
-→ Authentication
-→ API integrations
-→ AI integrations
-→ Admin dashboards
-→ Automation
-→ Deployment
-→ Testing
-→ Iteration
+- Product planning
+- Frontend development
+- Backend development
+- UI/UX
+- Database design
+- Authentication
+- API integrations
+- AI integrations
+- Admin systems
+- Automation
+- Deployment
+- Debugging
+- Testing
+- Security
+- Performance
+- Mobile responsiveness
 
-My long-term goal is to build useful **AI-powered SaaS products, websites, mobile applications and automation tools** for creators, startups, businesses and everyday users.
+My goal is simple:
 
----
-
-# 🧪 Developer + Chemistry Student
-
-My academic background is currently in **Chemistry**, while much of my independent learning and project work focuses on software development and AI.
-
-I see these as complementary skills.
-
-Science teaches structured thinking, experimentation and analysis.
-
-Software gives me a way to turn ideas into tools that other people can actually use.
+**Get better at turning an idea into something that actually works.**
 
 ---
 
-# 🌱 Currently Learning
+# 📚 Currently Learning
 
-* Advanced Flutter development
-* Full-stack application architecture
-* React & Next.js
-* TypeScript
-* Supabase
-* PostgreSQL
-* API architecture
-* AI API integration
-* Prompt engineering
-* AI agents
-* Automation systems
-* SaaS architecture
-* Application security
-* Deployment workflows
-* Scalable product design
+Some of the areas I'm actively improving:
+
+- Flutter
+- Dart
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Supabase
+- PostgreSQL
+- REST APIs
+- Backend architecture
+- Authentication
+- AI API integration
+- Prompt engineering
+- AI agents
+- Automation
+- SaaS architecture
+- Deployment
+- Security
+- Git & GitHub
+
+I don't try to pretend I know everything in this list.
+
+Some are technologies I already use, while others are things I'm still getting better at through projects.
 
 ---
 
-# 🤝 Open to
+# 🤝 Open To
 
-I'm interested in:
+I'm always interested in meeting people who like building things.
 
-* Open-source collaboration
-* AI projects
-* SaaS projects
-* Startup ideas
-* Web application development
-* Mobile application development
-* Developer tools
-* Automation products
-* Student technology communities
-* Experimental AI products
-* Learning with other developers
+I'm open to:
+
+- Open-source projects
+- AI projects
+- Web applications
+- Flutter projects
+- SaaS ideas
+- Automation projects
+- Startup projects
+- Developer tools
+- Student technology communities
+- Learning with other developers
+- Interesting experimental projects
 
 ---
 
@@ -395,9 +521,9 @@ I'm interested in:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MdImranTm&show_icons=true&include_all_commits=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MdImranTm&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdImranTm&layout=compact&langs_count=8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdImranTm&layout=compact&hide_border=true&langs_count=8" />
 
 </div>
 
@@ -407,7 +533,7 @@ I'm interested in:
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=MdImranTm" />
+<img src="https://streak-stats.demolab.com?user=MdImranTm&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -417,17 +543,17 @@ I'm interested in:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MdImranTm" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MdImranTm&hide_border=true" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-# 🏆 GitHub Profile Trophies
+# 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=MdImranTm&column=7&margin-w=10&margin-h=10" />
+<img src="https://github-profile-trophy.vercel.app/?username=MdImranTm&column=7&margin-w=8&margin-h=8&no-frame=true" />
 
 </div>
 
@@ -437,39 +563,15 @@ I'm interested in:
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MdImranTm/MdImranTm/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+<img src="https://raw.githubusercontent.com/MdImranTm/MdImranTm/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
----
-
-# 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/MdImranTm">
-<img src="https://img.shields.io/badge/GitHub-MdImranTm-000?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://x.com/MdImranTm">
-<img src="https://img.shields.io/badge/X-@MdImranTm-000?style=for-the-badge&logo=x" />
-</a>
-
-<a href="https://t.me/MdImranTm">
-<img src="https://img.shields.io/badge/Telegram-MdImranTm-000?style=for-the-badge&logo=telegram" />
-</a>
-
-<a href="https://wa.me/8801538421302">
-<img src="https://img.shields.io/badge/WhatsApp-Contact_Me-000?style=for-the-badge&logo=whatsapp" />
-</a>
-
-</div>
+> The contribution snake requires a GitHub Actions workflow to generate the image.
 
 ---
 
-# 💬 Ask Me About
-
-`AI Development`
+# 💬 Things I'm Happy to Talk About
 
 `Web Development`
 
@@ -479,64 +581,144 @@ I'm interested in:
 
 `SaaS`
 
+`AI Tools`
+
 `Automation`
 
-`API Integration`
-
-`Vibe Coding`
+`REST APIs`
 
 `Product Development`
 
-`AI-Powered Tools`
+`AI-assisted Development`
+
+`Admin Dashboards`
+
+`Building Side Projects`
 
 ---
 
-# ⚡ A Little More About Me
+# 📫 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/MdImranTm">
+<img src="https://img.shields.io/badge/GitHub-MdImranTm-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://wa.me/8801538421302">
+<img src="https://img.shields.io/badge/WhatsApp-Contact_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
+<br>
+<a href="https://x.com/MdImranTm"> 
+<img src="https://img.shields.io/badge/X-@MdImranTm-000?style=for-the-badge&logo=x" /> 
+</a>
+
+<a href="https://t.me/MdImranTm"> 
+<img src="https://img.shields.io/badge/Telegram-MdImranTm-000?style=for-the-badge&logo=telegram" /> 
+</a>
+
+
+
+</div>
+
+---
+
+# ⚡ A Little About Me in Code
 
 ```javascript
 const mdImran = {
+  name: "Md Imran",
   username: "MdImranTm",
   location: "Bangladesh 🇧🇩",
-  education: "Chemistry Honours Student",
+
+  education: {
+    degree: "Honours",
+    subject: "Chemistry"
+  },
 
   interests: [
-    "Artificial Intelligence",
     "Web Development",
     "Mobile Apps",
+    "AI",
     "SaaS",
     "Automation",
     "APIs",
-    "Product Development"
+    "Product Building"
   ],
 
-  technologies: {
-    web: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js"],
-    mobile: ["Flutter", "Dart"],
-    backend: ["PHP", "Supabase", "PostgreSQL", "Firebase"],
-    ai: ["OpenAI", "LLM APIs", "AI Automation"],
-    deployment: ["Vercel", "Cloudflare", "cPanel", "Apache", "Nginx"]
+  tools: {
+    frontend: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js"
+    ],
+
+    mobile: [
+      "Flutter",
+      "Dart"
+    ],
+
+    backend: [
+      "PHP",
+      "Supabase",
+      "PostgreSQL",
+      "Firebase"
+    ],
+
+    deployment: [
+      "Vercel",
+      "Cloudflare",
+      "GitHub",
+      "cPanel"
+    ],
+
+    currentlyLearning: [
+      "Full-stack architecture",
+      "AI integrations",
+      "Automation",
+      "Scalable product development"
+    ]
   },
 
-  currentlyBuilding: "Useful AI-powered products 🚀",
+  currentGoal:
+    "Keep learning by building real projects.",
 
-  philosophy: "Learn → Build → Test → Improve → Repeat"
+  approach:
+    "Build → Test → Break → Fix → Improve"
 };
 ```
 
 ---
 
+# 🌱 One Last Thing
+
+I didn't start learning development because I had everything figured out.
+
+I started because I was curious about how websites, apps and online tools actually worked.
+
+That curiosity eventually turned into building my own.
+
+There is still a lot I want to learn, but that's one of the reasons I enjoy this field.
+
+Every project teaches me something the previous one didn't.
+
 <div align="center">
-
-## 🚀 Build. Learn. Automate. Improve.
-
-### Turning ideas into useful digital products.
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=MdImranTm\&style=for-the-badge)
+### Build things. Learn from them. Make the next one better.
 
-<br><br>
+<br>
 
-⭐ **Thanks for visiting my GitHub profile!**
+⭐ Thanks for stopping by.
+
+<br>
+
+<a href="https://github.com/MdImranTm">
+<img src="https://img.shields.io/badge/Follow_on_GitHub-MdImranTm-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
